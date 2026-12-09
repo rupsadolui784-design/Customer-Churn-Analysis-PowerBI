@@ -15,7 +15,7 @@ The objective is to transform customer data into meaningful insights that can su
 ![Churn Analysis](screenshots/Page-2-Churn-Analysis.jpg)
 
 ### Page 3 – Customer Insights
-![Customer Insights](screenshots/Page-3-Customer-Insights.jpg)
+![Customer Insights](screenshots/Page-3-Risk-Segmentation.jpg)
 
 ## 🎯 Project Objectives
 
@@ -41,7 +41,7 @@ Customer-Churn-Analysis-PowerBI/
 ├── screenshots/
 │   ├── Page-1-Customer-Overview.jpg
 │   ├── Page-2-Churn-Analysis.jpg
-│   └── Page-3-Customer-Insights.jpg
+│   └── Page-3-Risk-Segmentation.jpg
 │
 ├── README.md
 ├── Project-Insights.md
