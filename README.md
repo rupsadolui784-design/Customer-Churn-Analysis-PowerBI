@@ -14,7 +14,7 @@ The objective is to transform customer data into meaningful insights that can su
 ### Page 2 – Churn Analysis
 ![Churn Analysis](screenshots/Page-2-Churn-Analysis.jpg)
 
-### Page 3 – Customer Insights
+### Page 3 – Risk Segmentation
 ![Customer Insights](screenshots/Page-3-Risk-Segmentation.jpg)
 
 ## 🎯 Project Objectives
