@@ -68,7 +68,7 @@ Customer-Churn-Analysis-PowerBI/
 
 ## 👩‍💻 Author
 
-**[Rupsa Dolui]**
+**Rupsa Dolui**
 
 B.Sc. Computer Science
 
